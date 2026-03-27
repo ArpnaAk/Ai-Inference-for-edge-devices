@@ -1,0 +1,36 @@
+{
+  "baseline": {
+    "accuracy": 91.3,
+    "latency_ms": 15.4,
+    "latency_p50": 15.51,
+    "latency_p95": 18.61,
+    "size_mb": 13.8,
+    "parameters": 3504872,
+    "throughput": 64
+  },
+  "pruned": {
+    "accuracy": 90.4,
+    "latency_ms": 13.8,
+    "size_mb": 13.8,
+    "parameters": 2453410,
+    "sparsity_pct": 30.0
+  },
+  "optimized": {
+    "accuracy": 89.8,
+    "latency_ms": 7.9,
+    "latency_p50": 7.89,
+    "latency_p95": 9.3,
+    "size_mb": 3.6,
+    "parameters": 3504872,
+    "throughput": 126,
+    "techniques": [
+      "L1 Unstructured Pruning 30%",
+      "Dynamic INT8 Quantization"
+    ]
+  },
+  "comparison": {
+    "speedup_x": 1.95,
+    "size_reduction_x": 3.83,
+    "accuracy_drop_pct": 1.5
+  }
+}
